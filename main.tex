@@ -1,0 +1,58 @@
+%!TeX program = xelatex
+
+\documentclass[aspectratio=169]{beamer}
+\usepackage[main=russian,english]{babel}
+\usetheme{Warsaw}
+
+\usepackage{fontspec}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{xltxtra}
+\usepackage{hyperref}
+\usepackage{multicol}
+\usepackage{unicode-math}
+\usepackage{changepage}
+\usepackage{caption}
+\usepackage{tcolorbox}
+
+\captionsetup[figure]{name=Fig.,labelsep=colon}
+\setbeamertemplate{caption}[numbered]
+\tcbuselibrary{skins}
+
+\newtcolorbox{shadowbox}{
+        enhanced,
+        colback=white,
+        colframe=white,
+        boxrule=0pt,
+        sharp corners=all,
+        arc=6pt,
+        drop shadow,
+        left=4mm,
+        right=4mm,
+        top=2mm,
+        bottom=2mm
+}
+
+\setmainfont{Iosevka NFM}
+\setmonofont{Iosevka NFM}
+\setsansfont{Iosevka NFM}
+\setromanfont{Iosevka NFM Italic}
+%\setmathfont{DejaVu Math TeX Gyre}
+\setmathfont{Latin Modern Math}
+
+\title{something VCG}
+\author{Pavel Shago}
+
+\institute {
+        Saint Petersburg State University\\
+        \vspace{0.15cm}
+        Faculty of Applied Mathematics and Control Processes
+}
+
+\begin{document}
+
+\begin{frame}
+        \titlepage
+\end{frame}
+
+\end{document}
